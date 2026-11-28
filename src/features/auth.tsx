@@ -94,6 +94,9 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const authenticate = async (path: string, body: unknown) => {
     ++revision.current;
     try {
+      // Wait for a sleeping backend before sending credentials; never replay
+      // the signup/signin POST automatically.
+      await request("/health");
       const session = await request<Session>(path, { method: "POST", body });
       if (!session.user)
         throw new Error(

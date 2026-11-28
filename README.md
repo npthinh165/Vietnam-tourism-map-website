@@ -1,5 +1,6 @@
 # Bản đồ Du lịch Việt Nam
-
+Link chạy trước khi chạy web: https://vietnamtrablmap-api.onrender.com/
+Link web: https://vietnamtrablmap.pages.dev/
 Ứng dụng dùng **Python 3.11+ + Flask + psycopg + PostgreSQL** cho toàn bộ API và nghiệp vụ; Waitress phục vụ production. Giao diện React 19/TypeScript, Vite, Tailwind CSS và Leaflet được giữ để bảo toàn bản đồ, tìm kiếm, bộ lọc và các tương tác trên trình duyệt. JavaScript vẫn cần cho giao diện web; Node.js dùng để build/dev frontend và chạy PGlite local, không xử lý API.
 
 Python giữ nguyên API, bảng PostgreSQL, ID, bcrypt, cookie phiên và CSRF của bản cũ. Không cần đăng ký lại tài khoản hay chuyển đổi dữ liệu. PostgreSQL có thể chạy độc lập hoặc dùng Supabase. Giao diện, thông báo và hạng thành viên bằng tiếng Việt.
